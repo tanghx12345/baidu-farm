@@ -1,0 +1,22 @@
+﻿# Local/private data
+.claude/
+account/
+accounts/
+*.bak
+
+# Capture/debug data
+安卓抓包数据/
+苹果抓包数据/
+百度免费红包/
+*.har
+*.hcy
+debug_raw.bin
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Misc local files
+/python
+Thumbs.db
+.DS_Store

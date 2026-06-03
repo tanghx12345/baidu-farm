@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>百度农场 Cookie 抓取</title>
+<style>
+  body { width: 380px; font-family: -apple-system, "Segoe UI", sans-serif; padding: 12px; margin: 0; }
+  h1 { font-size: 14px; margin: 0 0 8px 0; }
+  label { display: block; font-size: 12px; color: #555; margin-top: 8px; }
+  input[type=text] { width: 100%; box-sizing: border-box; padding: 6px; font-size: 13px; }
+  button { margin-top: 10px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+  button.primary { background: #2962ff; color: white; border: none; border-radius: 4px; }
+  button.secondary { background: #f0f0f0; border: 1px solid #ccc; border-radius: 4px; }
+  pre { background: #f7f7f7; padding: 8px; font-size: 11px; max-height: 180px; overflow: auto; white-space: pre-wrap; word-break: break-all; margin-top: 8px; border-radius: 4px; }
+  .status { font-size: 12px; margin-top: 6px; }
+  .status.ok { color: #2e7d32; }
+  .status.warn { color: #c62828; }
+  .row { display: flex; gap: 6px; }
+  .row button { flex: 1; }
+</style>
+</head>
+<body>
+  <h1>百度农场 Cookie 抓取</h1>
+  <label>账号标签（写到 account.json 的 label 字段，如 A / B / G）</label>
+  <input type="text" id="label" value="X" maxlength="16">
+
+  <div class="row">
+    <button id="grab" class="primary">抓取 cookie</button>
+    <button id="copy" class="secondary" disabled>复制 JSON</button>
+    <button id="download" class="secondary" disabled>下载 account.json</button>
+  </div>
+
+  <div id="status" class="status"></div>
+  <pre id="output">尚未抓取。请先在当前浏览器登录百度，并访问一次 https://m.baidu.com/（让服务器种下 BAIDUCUID），再点「抓取 cookie」。</pre>
+
+<script src="popup.js"></script>
+</body>
+</html>

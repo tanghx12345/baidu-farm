@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "百度农场 Cookie 抓取",
+  "version": "1.0.0",
+  "description": "一键抓取百度 .baidu.com 域 cookie，生成农场脚本可用的 account.json",
+  "permissions": ["cookies", "activeTab", "scripting"],
+  "host_permissions": ["*://*.baidu.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "抓取百度农场 cookie"
+  }
+}
